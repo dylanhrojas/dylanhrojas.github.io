@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dylan Hernandez | ML Engineer</title>
+  <meta name="description" content="Aspiring ML Engineer. Python, FastAPI, Data Science Research Intern at CIMAT.">
+  <style>
+    body { max-width: 680px; margin: 0 auto; border-top: 4px solid #1f5f8b; padding: 3rem 1.25rem; background: #fff; color: #222; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; overflow-wrap: break-word; }
+    h1 { margin: 0; font-size: 2rem; line-height: 1.2; }
+    h2 { margin: 0 0 1.25rem; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: #1f5f8b; }
+    h3 { margin: 0 0 .4rem; font-size: 1.05rem; line-height: 1.4; }
+    a, a:visited { color: #1f5f8b; text-underline-offset: 3px; }
+    nav { display: flex; gap: 1.25rem; margin-top: 1.25rem; }
+    section { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #ddd; }
+    article + article { margin-top: 2.25rem; }
+    ul { padding-left: 1.1rem; }
+    dl { display: grid; grid-template-columns: 9rem 1fr; gap: .6rem 1rem; margin: 0; }
+    dt { color: #666; }
+    dd { margin: 0; }
+    .tech { color: #666; font-size: .875rem; }
+    .chips { display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; margin: 0; list-style: none; }
+    .chips li { display: flex; align-items: center; gap: .4rem; padding: .1rem .6rem; background: #f3f6f9; border: 1px solid #e0e7ee; border-radius: 4px; font-size: .875rem; }
+    .chips img { width: 16px; height: 16px; }
+    footer { margin-top: 3rem; color: #666; font-size: .875rem; }
+    @media (max-width: 500px) {
+      dl { grid-template-columns: 1fr; gap: 0; }
+      dd { margin-bottom: .75rem; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Dylan Hernandez</h1>
+    <p>Aspiring ML Engineer | Python | FastAPI | Data Science Research Intern at CIMAT</p>
+    <p>Data science background — from exploratory analysis and feature engineering to deployed, containerized ML APIs.</p>
+    <p><strong>Actively seeking remote ML/Data roles (entry-level). Available now.</strong></p>
+    <nav>
+      <a href="https://github.com/dylanhrojas">GitHub</a>
+      <a href="https://www.linkedin.com/in/dylan-hernandez-rojas">LinkedIn</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <dl>
+      <dt>Location</dt><dd>Veracruz, Mexico (open to remote)</dd>
+      <dt>Education</dt><dd>Computer Systems Engineering, Universidad de Montemorelos</dd>
+      <dt>Current</dt><dd>Data Science Research Intern at Centro de Investigación en Matemáticas (CIMAT)</dd>
+      <dt>Focus</dt><dd>Data science, feature engineering, data pipelines, API design, ML deployment</dd>
+      <dt>Languages</dt><dd>Spanish (native), English (C1 Advanced, EF SET 63/100, 2026)</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Tech Stack</h2>
+    <dl>
+      <dt>Languages</dt><dd><ul class="chips"><li><img src="icons/python.svg" alt="">Python</li><li>SQL</li><li><img src="icons/java.svg" alt="">Java</li></ul></dd>
+      <dt>Libraries/Frameworks</dt><dd><ul class="chips"><li><img src="icons/pandas.svg" alt="">Pandas</li><li><img src="icons/numpy.svg" alt="">NumPy</li><li><img src="icons/scikitlearn.svg" alt="">Scikit-learn</li><li>XGBoost</li><li><img src="icons/matplotlib.svg" alt="">Matplotlib</li><li>Seaborn</li><li><img src="icons/fastapi.svg" alt="">FastAPI</li><li><img src="icons/streamlit.svg" alt="">Streamlit</li><li>Pydantic</li><li><img src="icons/spring.svg" alt="">Spring Boot</li></ul></dd>
+      <dt>Cloud/Infra</dt><dd><ul class="chips"><li><img src="icons/amazonwebservices.svg" alt="">AWS (S3, Athena)</li><li><img src="icons/terraform.svg" alt="">Terraform</li></ul></dd>
+      <dt>Tools</dt><dd><ul class="chips"><li><img src="icons/git.svg" alt="">Git</li><li><img src="icons/docker.svg" alt="">Docker</li><li><img src="icons/pytest.svg" alt="">pytest</li><li><img src="icons/githubactions.svg" alt="">GitHub Actions</li><li><img src="icons/vscode.svg" alt="">VS Code</li><li><img src="icons/jupyter.svg" alt="">Jupyter</li></ul></dd>
+      <dt>Databases</dt><dd><ul class="chips"><li><img src="icons/postgresql.svg" alt="">PostgreSQL</li><li><img src="icons/microsoftsqlserver.svg" alt="">SQL Server</li></ul></dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <article>
+      <h3>NYC Taxi Demand Forecasting on AWS (in progress)</h3>
+      <p>Hourly taxi demand forecasting for NYC's 20 busiest pickup zones, using 2025 yellow-taxi trips (~48.7M rows). The data pipeline loads raw data into S3, cleans and aggregates it by hour with Athena, and stores the result as Parquet, with infrastructure managed in Terraform. Forecasting model, API and dashboard are pending.</p>
+      <ul>
+        <li>Hourly dataset of 175,200 rows (20 zones × 8,760 hours)</li>
+        <li>Month-partitioned Parquet cut data scanned in a benchmark query from 5.21 GB (CSV) to 11 MB, and median runtime from 1.71 s to 0.78 s</li>
+        <li>18:00 is the most common peak hour (10 of 20 zones)</li>
+      </ul>
+      <p class="tech">AWS S3, Amazon Athena, Terraform, SQL, Parquet</p>
+      <p><a href="https://github.com/dylanhrojas/nyc-taxi-demand">View code: nyc-taxi-demand</a></p>
+    </article>
+
+    <article>
+      <h3>Employee Attrition Predictor</h3>
+      <p>End-to-end binary classifier that estimates the probability that an employee leaves a company, using the IBM HR Analytics dataset (synthetic, 1,470 employees). Includes model comparison with cross-validation and hyperparameter tuning, a reusable preprocessing pipeline, and deployment through a FastAPI endpoint and a Streamlit form, containerized with Docker Compose. Covered with pytest tests and a GitHub Actions CI that trains the model and builds the Docker images.</p>
+      <ul>
+        <li>Logistic Regression selected over XGBoost and Random Forest (which overfit heavily)</li>
+        <li>Test set: recall 0.66, F2 0.57, ROC AUC 0.81</li>
+        <li>Interpretable coefficients (overtime, business travel and time since last promotion increase risk)</li>
+      </ul>
+      <p class="tech">Python, Pandas, Scikit-learn, XGBoost, Statsmodels, FastAPI, Streamlit, Pydantic, Docker, pytest, GitHub Actions, Jupyter</p>
+      <p><a href="https://github.com/dylanhrojas/employee-attrition-predictor">View code: employee-attrition-predictor</a></p>
+    </article>
+
+    <article>
+      <h3>Discriminant Feature Analysis in Lipids: Mouse vs NMR (private)</h3>
+      <p>Analysis of molecular lipid data with supervised classification, to identify the features that discriminate mouse and naked mole-rat (NMR) lipids. Includes data exploration, feature engineering, model training, and embeddings to visualize patterns in lipid membranes.</p>
+      <ul>
+        <li>Classification models with F1-score ≈ 1.0, also with scale-invariant features only</li>
+        <li>UMAP embeddings with Silhouette scores of 0.751 (CHOL) and 0.810 (DPSM)</li>
+        <li>NMR cholesterol subpopulations identified (k=3, Adjusted Rand Index 0.93)</li>
+        <li>Key discriminant features identified using XGBoost</li>
+      </ul>
+      <p class="tech">Python, NumPy, Pandas, Scikit-learn, XGBoost, t-SNE, UMAP, Jupyter</p>
+    </article>
+
+    <article>
+      <h3>E-Commerce EDA</h3>
+      <p>Exploratory data analysis of 541,909 online retail transactions, including data cleaning, RFM customer segmentation, visualization and reporting of insights.</p>
+      <p class="tech">Python, Pandas, Matplotlib, Seaborn</p>
+      <p><a href="https://github.com/dylanhrojas/ecommerce-eda">View code: ecommerce-eda</a></p>
+    </article>
+  </section>
+
+  <footer>
+    <p>Thanks for visiting!</p>
+  </footer>
+</main>
+</body>
+</html>
